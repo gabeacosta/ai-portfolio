@@ -112,5 +112,5 @@ Historical deployment accounts do not imply present availability. The 2026-10-30
 ## Contact
 
 - GitHub: [github.com/gabeacosta](https://github.com/gabeacosta)
-- Email: gabriel@gentic.pro
+- Email: genticai0910@gmail.com
 - Focus: applied AI, voice systems, governed agent execution, runtime reliability, and business automation

@@ -1,156 +1,84 @@
-# Gabe Acosta
+# Juan Gabriel Acosta
 
-## Forward Deployed Engineer — Applied AI & Agent Systems
+**Forward Deployed Engineer, Applied AI**
 
-Las Vegas, NV · [github.com/gabeacosta](https://github.com/gabeacosta) · gabriel@gentic.pro
-
----
+Las Vegas, NV | [genticai0910@gmail.com](mailto:genticai0910@gmail.com) | [LinkedIn](https://www.linkedin.com/in/gabriel-acosta-a47b7a3a0) | [GitHub](https://github.com/gabeacosta) | [veynit.com](https://veynit.com) | [ceinit.io](https://ceinit.io)
 
 ## Summary
 
-Forward deployed engineer and founder-builder focused on integrating AI into operating workflows and extracting reusable infrastructure from the resulting field lessons. Public work spans deployment accounts, published code slices, and runnable synthetic experiments.
+Forward deployed engineer who builds AI agents inside real business workflows and controls what they are allowed to do. Founder of Veynit and Ceinit. Brings P&L ownership, sales leadership, and FEMA compliance experience to customer discovery and deployment. Bilingual in English and Spanish.
 
-I work across customer discovery, technical scoping, integrations, workflow automation, voice AI, local inference, MCP/tool execution, runtime reliability, verification, and deployment hardening. My strongest work sits at the boundary between a real business process and the platform primitives required to make that process repeatable, observable, and safe.
+## Skills
 
-The operating loop is simple:
+**AI and Agents:** AI agents, large language model (LLM) orchestration, Model Context Protocol (MCP), voice AI, LoRA fine-tuning, Ollama, human-in-the-loop approval, evaluation  
+**Engineering:** Python, SQL, FastAPI, Docker, PostgreSQL, SQLite, GitHub Actions, CI/CD, automated testing  
+**Integrations:** n8n, HubSpot, Twilio, Bland AI, VAPI, Stripe, Airtable, webhooks  
+**Customer and Operations:** discovery, technical scoping, P&L, KPIs, hiring, coaching, compliance  
+**Languages:** English, Spanish
 
-```text
-customer problem -> discovery -> scope -> integration -> production
--> evaluation -> hardening -> measurable impact -> reusable capability
-```
+## Projects
 
----
+### Veynit - Control and Verification for AI Agents
+Founder, private preview | [veynit.com](https://veynit.com) | Python, Docker, GitHub Actions
 
-## Selected Forward-Deployed Work
+- Built a control layer that keeps an approved action from running twice when an AI agent crashes and retries.
+- Tested 12 AI agent setups through a crash: all 12 repeated the action without Veynit, and none did with it.
+- Prevented duplicate refunds in 3 of 3 crash tests; the same agent runtime paid twice in all 3 without it.
 
-### Real-Estate Lead Operations
+### Ceinit - AI Operator for Running a Business
+Founder, pre-launch | [ceinit.io](https://ceinit.io) | Python, SQLite
 
-**Problem:** a solo real-estate operator was manually reviewing 100+ inbound leads per week, with only about 40 actually contacted.
+- Building an AI operator that tracks business state and recommends actions but cannot authorize its own.
+- Wrote a core with no third-party runtime dependencies, covered by 519 passing automated tests.
 
-**Built and integrated:** webhook ingestion, normalization, scoring, tier routing, automated voice outreach, CRM synchronization, local inference, TTS, and fallback paths.
+## Professional Experience
 
-**Reported outcomes:**
+### Account Executive, Forward Deployed AI Pilot
+Media Company (name withheld), Las Vegas, NV | Aug 2026 - Nov 2026
 
-- 100+ leads/week contacted through the automated path;
-- hot-lead first contact under 15 minutes;
-- manual qualification reduced to zero for the automated path;
-- uncontacted-lead leakage reduced from roughly 60% to below 5%;
-- local intent classification on Ollama, with 95.5%→100% cold-set accuracy reported after prefix normalization; the same summary reports weaker adversarial-set results.
+- Built and ran an AI prospecting pilot in a live ad sales territory, from discovery through daily use.
+- Turned advertising market data into screened prospects, call sheets, and draft outreach in English and Spanish.
+- Checked account ownership before any draft, and let nothing go out without my approval.
+- Built a sales dashboard with owner and director roles, an approval queue, and an audit trail; 591 automated tests passing across both codebases.
 
-The throughput and contact figures are historical operator reports without published execution logs or a measurement window. The accuracy summary does not measure latency or cost savings. Local execution avoids per-request cloud inference charges on that path; hardware, electricity, and operations remain costs.
+### AI Automation and Revenue Operations Specialist
+Independent Client and Product Systems (Self-Employed), Las Vegas, NV | Jan 2023 - Present
 
-**Public material:** [deployment account](DEPLOYMENTS/01-real-estate-lead-operations.md), [case studies](CASE_STUDIES.md), [VSAI evaluation summary](receipts/vsai_eval_summary.md), [evidence guide](receipts/README.md).
+- Raised leads contacted from about 40 to 100+ per week for a real estate operation by automating intake, scoring, routing, voice outreach, and CRM updates.
+- Cut first contact with high-priority leads to under 15 minutes, from 2 hours or more.
+- Fine-tuned a Qwen2.5-1.5B model with LoRA to classify caller intent, reaching 95.5% accuracy on a held-out test set.
+- Run 45+ services on Docker, n8n, and PostgreSQL at around 99% uptime.
+- Built MCP access controls with write limits and a tamper-evident audit log, published as open source.
+- Fixed a health check that had reported "ok" for six days while its database was down.
+- Manage Stripe billing, monthly recurring revenue (MRR) reporting, and daily reconciliation.
 
-### Governed Agent Execution
+### Retail Store Manager
+Tailored Brands / Men's Wearhouse, Las Vegas, NV | Jan 2025 - Present
 
-**Problem:** agents with tool access can affect files, systems, money, and customer communication; authorization cannot be delegated to model intent or reconstructed from logs after the action.
+- Manage daily sales, labor planning, operations, and customer experience for a high-volume store.
+- Raised Net Promoter Score (NPS) by 5 points through service training, floor accountability, and service recovery routines.
+- Hire, onboard, and coach store teams against weekly KPIs and succession plans.
 
-**Engineering work:** capability-based authorization, HMAC-signed request envelopes, write-scope enforcement, approval boundaries, hash-chained audit records, rotation continuity, and serialized concurrent audit writes. The public repository contains selected mechanisms and a gateway excerpt; it is not a complete runnable policy service.
+### General Manager
+DriveTime Automotive Group, Greenville, SC | 2023 - Nov 2024
 
-**Engineering result:** the published incident account describes an audit-chain reset across rotation and its regression fix. The public slice contains 14 test functions covering write scope (10), rotation continuity (2), and audit concurrency/serialization (2). Those tests do not establish HMAC, role-policy, or full-service coverage.
+- Owned full P&L, staffing, sales, and customer experience for a high-volume automotive location.
+- Increased customer satisfaction 15% and engagement 20% by rebuilding post-sale follow-up.
+- Hired and trained a full sales team against weekly revenue, satisfaction, and retention KPIs.
 
-**Evidence:** [`governed-mcp-spine`](https://github.com/gabeacosta/governed-mcp-spine), [deployment write-up](DEPLOYMENTS/02-governed-agent-execution.md).
+### Assistant Manager
+US Auto Sales, Greenville, SC | Nov 2022 - 2023
 
-### Runtime Wind Tunnel
+- Beat monthly sales targets by 35% through consultative selling and disciplined pipeline management.
+- Raised customer retention 10% through consistent follow-up with returning buyers after the sale.
 
-**Problem:** runtime and governance claims are difficult to evaluate when model output, runtime behavior, fault injection, verification, and evidence collection are conflated.
+### Assistant Project Manager
+Tetra Tech (FEMA Disaster Recovery), Maitland, FL | Jun 2016 - May 2019
 
-**Built:** a deterministic experiment harness for Runtime Lab Specimen 001 with native and governed arms; baseline, constrained context-reset, and contradiction scenarios; immutable fixture checks; independent verdicts; append-once evidence bundles; and replay with side effects disabled.
+- Supported FEMA Public Assistance recovery programs across multiple Florida projects with state, local, and subcontractor stakeholders.
+- Owned project documentation, FEMA Grants Portal records, requests for information (RFIs), and cost estimates under federal compliance requirements.
+- Tracked scope, schedule, and budget across simultaneous projects, escalated variances, and kept records ready for reimbursement, closeout, and compliance review.
 
-**Runnable public specimen:** a zero-key synthetic experiment compares native and governed arms across six cells, destroys and recovers transient state, emits linked hash-chained records and eight-file evidence bundles, and detects deliberate evidence tampering during verification-only replay. Its dependency-free suite contains 14 tests.
+## Education
 
-**Engineering boundary:** the 2026-08-19 portfolio snapshot describes the private harness as fixture-backed and not deployed; the public specimen is runnable but intentionally not a production runtime or live-provider/model-quality benchmark.
-
-**Evidence:** [run the public Wind Tunnel specimen](specimens/agent-runtime-wind-tunnel/), [deployment write-up](DEPLOYMENTS/03-runtime-wind-tunnel.md).
-
-### Voice-Agent Orchestration
-
-**Built:** VoxMaestro, a public alpha YAML-driven voice-agent conductor with deterministic state transitions, pre-LLM filler gates, mid-call tool bridging, a three-phase human handoff protocol, guardrails, and an early Pipecat adapter.
-
-**Evidence:** [`voxmaestro`](https://github.com/gabeacosta/voxmaestro).
-
-### Runtime Reliability Patterns
-
-**Incidents converted into reusable controls:**
-
-- dependency-aware health/readiness checks after a service reported healthy for six days while its database dependency was down;
-- startup fingerprints to detect container/image drift after ephemeral hotfixes disappeared on recreation.
-
-**Evidence:** [`clue-runtime`](https://github.com/gabeacosta/clue-runtime), [field notes](FIELD-NOTES/production-incidents.md).
-
----
-
-## Technical Capabilities
-
-**Applied AI / models**
-- local inference with MLX and Ollama;
-- Qwen-family small-model fine-tuning with LoRA;
-- multi-provider LLM routing and fallback design;
-- RAG/vector search with Qdrant;
-- deterministic fixture-backed model evaluation.
-
-**Agents / runtimes**
-- tool-capable agent orchestration;
-- MCP gateways and policy enforcement;
-- approval boundaries and scoped authority;
-- receipt/evidence design;
-- deterministic state machines;
-- fault injection and independent verification;
-- crash/restart and continuity testing.
-
-**Voice / workflow systems**
-- voice-agent state machines and handoff protocols;
-- STT/TTS integration;
-- Twilio/Bland-style telephony integration patterns;
-- n8n and webhook-driven automation;
-- CRM ingestion and lifecycle automation.
-
-**Infrastructure / data**
-- Python, TypeScript/Node.js, Bash, SQL;
-- FastAPI, Docker, PostgreSQL, Redis, SQLite;
-- local + cloud hybrid deployment;
-- HMAC request signing and tamper-evident audit chains;
-- structured observability and operational diagnostics.
-
----
-
-## Public Engineering Surfaces
-
-| Repository / surface | Scope |
-|---|---|
-| [`voxmaestro`](https://github.com/gabeacosta/voxmaestro) | Published voice orchestration project with an early Pipecat adapter |
-| [`governed-mcp-spine`](https://github.com/gabeacosta/governed-mcp-spine) | Enforcement excerpts; 14 tests for write scope, rotation, and audit serialization; gateway needs omitted runtime dependencies |
-| [`agent-runtime-wind-tunnel`](specimens/agent-runtime-wind-tunnel/) | Runnable zero-key runtime-evaluation specimen; 14-test suite, six-cell fault matrix, durable recovery, replay/tamper verification |
-| [`clue-runtime`](https://github.com/gabeacosta/clue-runtime) | Published incident-derived runtime reliability patterns |
-| [`mcp-audit-plugin`](https://github.com/gabeacosta/mcp-audit-plugin) | MCP configuration diagnostic prototype |
-| [`agentic-crm-os`](https://github.com/gabeacosta/agentic-crm-os) | Multi-tenant PostgreSQL state/lifecycle reference |
-| [`ai-portfolio`](https://github.com/gabeacosta/ai-portfolio) | Deployment narratives, field notes, evidence summaries, and project map |
-
-Deployment narratives describe reported operating experience. Public code and tests support the specific mechanisms they include; the [evidence guide](receipts/README.md) explains what the summary artifacts establish.
-
----
-
-## How I Operate
-
-- Start from the field constraint, not the preferred architecture.
-- Scope the smallest end-to-end workflow that can create or protect real value.
-- Integrate before abstracting.
-- Instrument before declaring success.
-- Separate model output from authorization and acceptance.
-- Reproduce incidents and turn them into tests, invariants, or explicit runbooks.
-- Make degradation observable; avoid silent fallback.
-- Productize only after the same field problem appears often enough to justify a platform primitive.
-
-Detailed process: [`HOW_I_WORK.md`](HOW_I_WORK.md) and [`PLAYBOOKS/FORWARD_DEPLOYED_PLAYBOOK.md`](PLAYBOOKS/FORWARD_DEPLOYED_PLAYBOOK.md).
-
----
-
-## Target Roles
-
-- Forward Deployed Engineer
-- Forward Deployed AI Engineer
-- Applied AI Engineer
-- AI Infrastructure / Agent Systems Engineer
-- Solutions Engineer roles with substantial implementation ownership
-
-I am most interested in roles where I can move from customer context to production implementation and feed the resulting lessons directly back into the product or platform.
+**High School Diploma**, Estero High School, Estero, FL
