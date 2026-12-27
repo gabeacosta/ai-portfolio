@@ -57,7 +57,7 @@ The historical case study reports an increase from roughly 40 to 100+ leads cont
 
 ### Governed agent execution
 
-The [public enforcement excerpt](https://github.com/gabeacosta/governed-mcp-spine) exposes filesystem write boundaries and audit-chain handling. Its 14 checked-in tests cover write scope, rotation fallback, and serial/concurrent local audit-file writes.
+The [public enforcement excerpt](https://github.com/gabeacosta/governed-mcp-spine) exposes filesystem write boundaries and audit-chain handling. Its 48 checked-in tests cover write scope, rotation fallback, and serial/concurrent local audit-file writes.
 
 The gateway source also describes capability and signed-envelope integration, but it references an unpublished signing helper. It is an inspectable slice; the public tests do not cover the full gateway or establish the private service's present deployment.
 

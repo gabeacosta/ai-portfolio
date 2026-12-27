@@ -47,7 +47,6 @@ Independent Client and Product Systems (Self-Employed), Las Vegas, NV | Jan 2023
 - Raised leads contacted from about 40 to 100+ per week for a real estate operation by automating intake, scoring, routing, voice outreach, and CRM updates.
 - Cut first contact with high-priority leads to under 15 minutes, from 2 hours or more.
 - Fine-tuned a Qwen2.5-1.5B model with LoRA to classify caller intent, reaching 95.5% accuracy on a held-out test set.
-- Run 45+ services on Docker, n8n, and PostgreSQL at around 99% uptime.
 - Built MCP access controls with write limits and a tamper-evident audit log, published as open source.
 - Fixed a health check that had reported "ok" for six days while its database was down.
 - Manage Stripe billing, monthly recurring revenue (MRR) reporting, and daily reconciliation.
