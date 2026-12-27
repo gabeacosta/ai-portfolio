@@ -52,7 +52,7 @@ The account demonstrates the integration pattern: separate synthesis from call c
 
 Local synthesis removes a metered cloud TTS charge for requests served locally. Hardware, power, operations, telephony, and any external fallback still belong in the operating budget.
 
-For runnable voice-orchestration work, see [VoxMaestro](https://github.com/gabeacosta/voxmaestro).
+For runnable voice-orchestration work, see [VozMaestro](https://github.com/gabeacosta/vozmaestro).
 
 ## Case Study 3: From Manual Lead Qualification to Automated Routing
 

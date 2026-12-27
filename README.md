@@ -55,7 +55,7 @@ The demo checks six runs, including two where the evidence is wrong on purpose a
 | [clue-runtime](https://github.com/gabeacosta/clue-runtime) | Health checks that can't hide a dead database | [![tests](https://github.com/gabeacosta/clue-runtime/actions/workflows/ci.yml/badge.svg)](https://github.com/gabeacosta/clue-runtime/actions) |
 | [agentreceipts](https://github.com/gabeacosta/agentreceipts) | Signed local records of what an AI agent did | [![tests](https://github.com/gabeacosta/agentreceipts/actions/workflows/tests.yml/badge.svg)](https://github.com/gabeacosta/agentreceipts/actions) |
 | [agentic-crm-os](https://github.com/gabeacosta/agentic-crm-os) | PostgreSQL lead tracking that stays correct when two updates collide | [![tests](https://github.com/gabeacosta/agentic-crm-os/actions/workflows/tests.yml/badge.svg)](https://github.com/gabeacosta/agentic-crm-os/actions) |
-| [VoxMaestro](https://github.com/gabeacosta/voxmaestro) | Voice agent conversation control with human handoff. Alpha. | [![CI](https://github.com/gabeacosta/voxmaestro/actions/workflows/ci.yml/badge.svg)](https://github.com/gabeacosta/voxmaestro/actions) |
+| [VozMaestro](https://github.com/gabeacosta/vozmaestro) | Voice agent conversation control with human handoff. Alpha. | [![CI](https://github.com/gabeacosta/vozmaestro/actions/workflows/ci.yml/badge.svg)](https://github.com/gabeacosta/vozmaestro/actions) |
 
 ## Problems I found and fixed
 

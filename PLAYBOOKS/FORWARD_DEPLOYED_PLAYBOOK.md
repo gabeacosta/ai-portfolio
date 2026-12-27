@@ -307,7 +307,7 @@ field-specific code
 
 Examples from this portfolio:
 
-- voice workflow pressure -> VoxMaestro orchestration primitives;
+- voice workflow pressure -> VozMaestro orchestration primitives;
 - agent action pressure -> governed MCP authorization primitives;
 - runtime incidents -> readiness/fingerprint controls;
 - runtime assurance pressure -> Wind Tunnel evidence/verifier boundaries.

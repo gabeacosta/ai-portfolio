@@ -84,7 +84,7 @@ The original account also reports cloud classification at 800 ms–1.2 s and loc
 
 ### Voice / action path
 
-Voice outreach and callback handling were treated as stateful workflow operations, not isolated model prompts. This work later informed the deterministic state, filler-gate, tool-bridge, and handoff patterns published in [`VoxMaestro`](https://github.com/gabeacosta/voxmaestro).
+Voice outreach and callback handling were treated as stateful workflow operations, not isolated model prompts. This work later informed the deterministic state, filler-gate, tool-bridge, and handoff patterns published in [`VozMaestro`](https://github.com/gabeacosta/vozmaestro).
 
 ---
 
@@ -140,7 +140,7 @@ This deployment fed several reusable platform ideas:
 
 Public proof surfaces that came from the same class of work include:
 
-- [`voxmaestro`](https://github.com/gabeacosta/voxmaestro);
+- [`vozmaestro`](https://github.com/gabeacosta/vozmaestro);
 - [`agentic-crm-os`](https://github.com/gabeacosta/agentic-crm-os);
 - [`smart-ai-router`](https://github.com/gabeacosta/smart-ai-router);
 - [`receipts/`](../receipts/).
