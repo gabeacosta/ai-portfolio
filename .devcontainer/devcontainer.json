@@ -1,0 +1,6 @@
+{
+  "name": "Wind Tunnel demo",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "workspaceFolder": "/workspaces/ai-portfolio",
+  "postAttachCommand": "cd specimens/agent-runtime-wind-tunnel && python3 -m wind_tunnel demo && python3 -m wind_tunnel tamper"
+}

@@ -19,9 +19,21 @@ The lead figures were reported by the operator. [How that system worked](DEPLOYM
 - **[Veynit](https://veynit.com)** controls what AI agents can do and proves what they did. Private preview.
 - **[Ceinit](https://ceinit.io)** is an AI operator that recommends business actions but can't authorize its own. Pre-launch.
 
+## See it work
+
+**[Veynit crash test](https://veynit.com):** a refund is approved, then the agent crashes and retries. The site shows the animation and the recorded results.
+
+**LeadFlow** catches a message written to trick the AI into a good score. [Watch with sound, 57 seconds](https://raw.githubusercontent.com/gabeacosta/leadflow-python-automation/main/docs/videos/leadflow-demo.mp4)
+
+[![LeadFlow scoring a lead, catching a prompt injection, and waiting for human approval](https://github.com/gabeacosta/leadflow-python-automation/raw/main/docs/images/leadflow-demo.gif)](https://github.com/gabeacosta/leadflow-python-automation)
+
 ## Run something in one minute
 
-This demo breaks an agent runtime on purpose, then checks the evidence. It needs Python 3.11+ and nothing else: no API keys, no installs.
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/gabeacosta/ai-portfolio?quickstart=1)
+
+The button opens the demo in your browser and runs it for you. You need a GitHub account, and it uses your own Codespaces time.
+
+This demo breaks an agent runtime on purpose, then checks the evidence. To run it on your own machine you need Python 3.11+ and nothing else: no API keys, no installs.
 
 ```bash
 git clone https://github.com/gabeacosta/ai-portfolio.git
